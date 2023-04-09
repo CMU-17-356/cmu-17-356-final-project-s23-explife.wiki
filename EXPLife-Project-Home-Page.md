@@ -3,8 +3,11 @@ Deliverable: You will also create a project home page that displays your project
 ### EXPLife
 
 ### Team Members:
+* Alex Chiu 
+* Emma Jiang
+* Benjamin Kwabi-Addo
 * Anusheh Mustafeez (amustafe)
-* 
+* Steven Zhang
 
 ### Project Logo:
 
