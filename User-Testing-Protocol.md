@@ -36,19 +36,19 @@ Add items
 3. Enter a task name, a date, and a priority for the task, and press the submission button.
 4. Verify that there is now a new entry for the new task and that its attributes appear.
 
-**Delete items**
+Delete items
 1. Navigate to the TODO screen.
 2. Click on a specific task.
 3. Press the delete button in the top right corner.
 4. Verify that the app navigates back to the TODO screen and that the deleted story is gone from the TODO list.
 
-**Edit items**
-Navigate to the TODO screen.
-1. Click on a specific task.
-2. Press the edit button in the top right corner.
-3. Modify the name, date, and priority values, and press submit.
-4. Verify that the information changes on the task page.
-5. Navigate back to the TODO screen using the back button on the top left corner, and verify that the changes propagated there as well.
+Edit items
+1. Navigate to the TODO screen.
+2. Click on a specific task.
+3. Press the edit button in the top right corner.
+4. Modify the name, date, and priority values, and press submit.
+5. Verify that the information changes on the task page.
+6. Navigate back to the TODO screen using the back button on the top left corner, and verify that the changes propagated there as well.
 
 Check off items
 1. Navigate to the TODO screen.
